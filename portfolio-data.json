@@ -7,26 +7,158 @@
     "contactMessage": "Ready to build a web app, dashboard or data project? Send a message and let's start.",
     "email": "mdmobin7903@gmail.com",
     "phone": "7903906481",
-    "socials": {"github": "https://github.com/codermobin", "linkedin": "https://www.linkedin.com/in/codermobin/", "x": "https://x.com/mdmobin_786"}
+    "socials": {
+      "github": "https://github.com/codermobin",
+      "linkedin": "https://www.linkedin.com/in/codermobin/",
+      "x": "https://x.com/mdmobin_786"
+    }
   },
-  "skills": ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Node.js", "Python", "Pandas", "NumPy", "Scikit-learn", "SQL", "MongoDB"],
-  "achievements": [
-    {"value": "20+", "label": "Projects Completed", "icon": "code"},
-    {"value": "5+", "label": "Data Analyst Projects", "icon": "chart"},
-    {"value": "10+", "label": "Happy Clients", "icon": "users"},
-    {"value": "2+", "label": "Years of Experience", "icon": "trophy"}
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "SQL",
+    "MongoDB"
   ],
-  "resume": {"path": "mdmobin-resume.pdf"},
+  "achievements": [
+    {
+      "value": "20+",
+      "label": "Projects Completed",
+      "icon": "code"
+    },
+    {
+      "value": "5+",
+      "label": "Data Analyst Projects",
+      "icon": "chart"
+    },
+    {
+      "value": "10+",
+      "label": "Happy Clients",
+      "icon": "users"
+    },
+    {
+      "value": "2+",
+      "label": "Years of Experience",
+      "icon": "trophy"
+    }
+  ],
+  "resume": {
+    "path": "mdmobin-resume.pdf"
+  },
   "projects": [
-    {"id": "analytics-dashboard", "title": "Analytics Dashboard", "description": "A responsive dashboard that brings key metrics and real-time data visualizations into one clear view. It helps users scan trends, compare results, and find useful insights.", "technologies": ["Next.js", "Tailwind CSS", "Chart.js"], "visual": "dashboard", "demoUrl": "#contact", "repoUrl": "https://github.com/codermobin", "imagePath": "", "filePath": ""},
-    {"id": "ai-career-consultant", "title": "AI Career Consultant", "description": "An AI-powered platform that helps people explore career directions based on their skills and interests. It turns a personal profile into relevant suggestions for career planning and possible next steps.", "technologies": ["React", "Node.js", "MongoDB"], "visual": "career", "demoUrl": "#contact", "repoUrl": "https://github.com/codermobin", "imagePath": "", "filePath": ""},
-    {"id": "customer-segmentation", "title": "Customer Segmentation", "description": "A machine-learning project that uses clustering algorithms to group customers with similar characteristics. Visualizing the segments makes patterns easier to explore and communicate.", "technologies": ["Python", "Scikit-learn", "Plotly"], "visual": "clusters", "demoUrl": "#contact", "repoUrl": "https://github.com/codermobin", "imagePath": "", "filePath": ""}
+    {
+      "id": "analytics-dashboard",
+      "title": "Analytics Dashboard",
+      "description": "A responsive dashboard that brings key metrics and real-time data visualizations into one clear view. It helps users scan trends, compare results, and find useful insights.",
+      "technologies": [
+        "Next.js",
+        "Tailwind CSS",
+        "Chart.js"
+      ],
+      "visual": "dashboard",
+      "demoUrl": "#contact",
+      "repoUrl": "https://github.com/codermobin",
+      "imagePath": "",
+      "filePath": ""
+    },
+    {
+      "id": "ai-career-consultant",
+      "title": "AI Career Consultant",
+      "description": "An AI-powered platform that helps people explore career directions based on their skills and interests. It turns a personal profile into relevant suggestions for career planning and possible next steps.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "visual": "career",
+      "demoUrl": "#contact",
+      "repoUrl": "https://github.com/codermobin",
+      "imagePath": "",
+      "filePath": ""
+    },
+    {
+      "id": "customer-segmentation",
+      "title": "Customer Segmentation",
+      "description": "A machine-learning project that uses clustering algorithms to group customers with similar characteristics. Visualizing the segments makes patterns easier to explore and communicate.",
+      "technologies": [
+        "Python",
+        "Scikit-learn",
+        "Plotly"
+      ],
+      "visual": "clusters",
+      "demoUrl": "#contact",
+      "repoUrl": "https://github.com/codermobin",
+      "imagePath": "",
+      "filePath": ""
+    }
   ],
   "certificates": [
-    {"id": "tcs-career-edge", "title": "TCS iON Career Edge - Young Professional", "issuer": "TCS iON", "date": "23 May - 30 June 2026", "certificateId": "272697-32319220-1016", "description": "Completed the Young Professional course. Topics included communication, presentation, resume writing, interview skills, business etiquette, accounting fundamentals, IT skills, and an overview of artificial intelligence.", "assetPath": "certificates/tcs-career-edge-young-professional.jpg", "filePath": "certificates/tcs-certificate.pdf"},
-    {"id": "data-science-internship", "title": "Data Science Internship", "issuer": "Apana Time Tech Solutions", "date": "10 January - 10 July 2026", "certificateId": "ATTS/TR25/150", "description": "Completed a Data Science Internship. The completion certificate is dated 12 July 2026.", "assetPath": "portfolio-assets/data-science-internship-preview.jpg", "filePath": "certificates/apana-time-data-science-internship.png"},
-    {"id": "excel-beginners-to-advanced", "title": "Microsoft Excel: Beginners to Advance", "issuer": "Skill Course", "date": "14 September 2026", "certificateId": "SC-KJBH38KQJZ", "description": "Completed the Microsoft Excel course from Skill Course.", "assetPath": "portfolio-assets/excel-certificate-preview.jpg", "filePath": "certificates/excel-beginners-to-advanced.png"},
-    {"id": "power-bi-micro-course", "title": "30 Days Power BI Micro Course", "issuer": "SkillCourse", "date": "11 September 2026", "certificateId": "SC-NO8R6DAQJ5", "description": "Completed the Power BI micro course from SkillCourse.", "assetPath": "portfolio-assets/power-bi-certificate-preview.jpg", "filePath": "certificates/power-bi-30-day-micro-course.png"},
-    {"id": "python-micro-course", "title": "30 Days Python Micro Course", "issuer": "SkillCourse", "date": "25 November 2026", "certificateId": "SC-XB9CCVDHXK", "description": "Completed the Python micro course from SkillCourse.", "assetPath": "portfolio-assets/python-certificate-preview.jpg", "filePath": "certificates/python-30-day-micro-course.png"}
+    {
+      "id": "tcs-career-edge",
+      "title": "TCS iON Career Edge - Young Professional",
+      "issuer": "TCS iON",
+      "date": "23 May - 30 June 2026",
+      "certificateId": "272697-32319220-1016",
+      "description": "Completed the Young Professional course. Topics included communication, presentation, resume writing, interview skills, business etiquette, accounting fundamentals, IT skills, and an overview of artificial intelligence.",
+      "assetPath": "certificates/tcs-career-edge-young-professional.jpg",
+      "filePath": "certificates/tcs-certificate.pdf"
+    },
+    {
+      "id": "data-science-internship",
+      "title": "Data Science Internship",
+      "issuer": "Apana Time Tech Solutions",
+      "date": "10 January - 10 July 2026",
+      "certificateId": "ATTS/TR25/150",
+      "description": "Completed a Data Science Internship. The completion certificate is dated 12 July 2026.",
+      "assetPath": "portfolio-assets/data-science-internship-preview.jpg",
+      "filePath": "certificates/apana-time-data-science-internship.png"
+    },
+    {
+      "id": "excel-beginners-to-advanced",
+      "title": "Microsoft Excel: Beginners to Advance",
+      "issuer": "Skill Course",
+      "date": "14 September 2026",
+      "certificateId": "SC-KJBH38KQJZ",
+      "description": "Completed the Microsoft Excel course from Skill Course.",
+      "assetPath": "portfolio-assets/excel-certificate-preview.jpg",
+      "filePath": "certificates/excel-beginners-to-advanced.png"
+    },
+    {
+      "id": "power-bi-micro-course",
+      "title": "30 Days Power BI Micro Course",
+      "issuer": "SkillCourse",
+      "date": "11 September 2026",
+      "certificateId": "SC-NO8R6DAQJ5",
+      "description": "Completed the Power BI micro course from SkillCourse.",
+      "assetPath": "portfolio-assets/power-bi-certificate-preview.jpg",
+      "filePath": "certificates/power-bi-30-day-micro-course.png"
+    },
+    {
+      "id": "python-micro-course",
+      "title": "30 Days Python Micro Course",
+      "issuer": "SkillCourse",
+      "date": "25 November 2026",
+      "certificateId": "SC-XB9CCVDHXK",
+      "description": "Completed the Python micro course from SkillCourse.",
+      "assetPath": "portfolio-assets/python-certificate-preview.jpg",
+      "filePath": "certificates/python-30-day-micro-course.png"
+    },
+    {
+      "id": "certificate-1796485894294",
+      "title": "hello",
+      "issuer": "hhjjfff",
+      "date": "41/10-2002",
+      "certificateId": "#45554455",
+      "description": "hhejjje",
+      "assetPath": "certificates/whatsapp-image-2026-12-05-at-7-59-03-pm-44054c87.jpeg",
+      "filePath": "certificates/whatsapp-image-2026-12-05-at-7-59-03-pm-44054c87.jpeg"
+    }
   ]
 }
