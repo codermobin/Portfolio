@@ -97,6 +97,20 @@
       "repoUrl": "https://github.com/codermobin",
       "imagePath": "",
       "filePath": ""
+    },
+    {
+      "id": "project-1796487472884",
+      "title": "Employee Management System",
+      "description": "Developed an employee management system using SQL for storing, updating, and managing employee records. Performed CRUD operations and optimized database queries for efficient record lookups.",
+      "technologies": [
+        "SQL",
+        "MySQL"
+      ],
+      "visual": "dashboard",
+      "demoUrl": "",
+      "repoUrl": "",
+      "imagePath": "portfolio-assets/gemini-generated-image-s8ni8os8ni8os8ni-51f6e251.png",
+      "filePath": ""
     }
   ],
   "certificates": [
