@@ -17,7 +17,7 @@
         <span class="brand-mark">M</span>
         <span>
           <strong>MD MOBIN</strong>
-          <small>Web Developer &amp; Data Analyst</small>
+          <small data-portfolio="role">Web Developer &amp; Data Analyst</small>
         </span>
       </a>
 
@@ -32,12 +32,13 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
         <a href="#experience">Experience</a>
         <a href="#blog">Blog</a>
         <a href="#contact">Contact</a>
       </nav>
 
-      <a class="download-btn" href="mdmobin-resume.pdf" download>
+      <a id="resumeDownload" class="download-btn" href="mdmobin-resume.pdf" download>
         <span>Download CV</span>
         <span aria-hidden="true">&darr;</span>
       </a>
@@ -50,8 +51,8 @@
   Hi, I'm <span class="wave">👋</span>
 </p>
           <h1>MD <span>MOBIN</span></h1>
-          <h2>Web Developer &amp; Data Analyst</h2>
-          <p class="hero-text">
+          <h2 data-portfolio="role">Web Developer &amp; Data Analyst</h2>
+          <p id="heroSummary" class="hero-text">
             I build fast, responsive and user-friendly web applications and analyze data to extract meaningful insights.
           </p>
 
@@ -137,16 +138,16 @@
           <div>
             <h2><span aria-hidden="true">01</span> About Me</h2>
             <p>
-              I'm MD MOBIN, a passionate Web Developer and Data Analyst. I love building elegant web solutions and analyzing data to solve real-world problems.
+              <span id="aboutSummary">I'm MD MOBIN, a passionate Web Developer and Data Analyst. I love building elegant web solutions and analyzing data to solve real-world problems.</span>
             </p>
-            <p>Always learning, always building.</p>
+            <p id="aboutTagline">Always learning, always building.</p>
             <a class="mini-btn" href="#contact">More About Me <span aria-hidden="true">+</span></a>
           </div>
         </article>
 
         <section id="skills" class="skills-card glass-card">
           <h2><span aria-hidden="true">&lt;/&gt;</span> Tech Stack</h2>
-          <div class="skill-grid">
+          <div id="skillGrid" class="skill-grid">
             <div class="skill html">HTML5</div>
             <div class="skill css">CSS3</div>
             <div class="skill js">JavaScript</div>
@@ -169,14 +170,14 @@
           <a href="#contact">View All Projects <span aria-hidden="true">&rarr;</span></a>
         </div>
 
-        <div class="project-grid">
+        <div id="projectGrid" class="project-grid">
           <article class="project-card glass-card">
             <div class="project-visual dashboard-preview">
               <span></span><span></span><span></span><span></span>
             </div>
             <div class="tag-row"><span>Next.js</span><span>Tailwind CSS</span><span>Chart.js</span></div>
             <h3>Analytics Dashboard</h3>
-            <p>A responsive analytics dashboard with real-time data visualization and insights.</p>
+            <p>A responsive dashboard that brings key metrics and real-time data visualizations into one clear view. It helps users scan trends, compare results, and find useful insights.</p>
             <div class="project-actions">
               <a href="#contact">Live Demo &nearr;</a>
               <a href="https://github.com/codermobin" target="_blank" rel="noreferrer">GitHub GH &nearr;</a>
@@ -193,7 +194,7 @@
             </div>
             <div class="tag-row"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
             <h3>AI Career Consultant</h3>
-            <p>AI-powered platform that suggests the best career path based on skills and interests.</p>
+            <p>An AI-powered platform that helps people explore career directions based on their skills and interests. It turns a personal profile into relevant suggestions for career planning and possible next steps.</p>
             <div class="project-actions">
               <a href="#contact">Live Demo &nearr;</a>
               <a href="https://github.com/codermobin" target="_blank" rel="noreferrer">GitHub GH &nearr;</a>
@@ -206,7 +207,7 @@
             </div>
             <div class="tag-row"><span>Python</span><span>Scikit-learn</span><span>Plotly</span></div>
             <h3>Customer Segmentation</h3>
-            <p>Machine learning project to segment customers using clustering algorithms.</p>
+            <p>A machine-learning project that uses clustering algorithms to group customers with similar characteristics. Visualizing the segments makes patterns easier to explore and communicate.</p>
             <div class="project-actions">
               <a href="#contact">Live Demo &nearr;</a>
               <a href="https://github.com/codermobin" target="_blank" rel="noreferrer">GitHub GH &nearr;</a>
@@ -215,8 +216,82 @@
         </div>
       </section>
 
+      <section id="certificates" class="projects-section">
+        <div class="section-heading">
+          <h2><span aria-hidden="true">★</span> Certificates &amp; Achievements</h2>
+          <a href="#contact">Discuss My Experience <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <p class="certificate-intro">I continue to grow through structured learning and hands-on work. These milestones include a Data Science internship and focused training in Microsoft Excel, Power BI, and Python.</p>
+
+        <div id="certificateGrid" class="project-grid certificate-grid">
+          <article class="project-card glass-card">
+            <div class="project-visual certificate-preview">
+              <img src="certificates/tcs-career-edge-young-professional.jpg" alt="TCS iON Career Edge - Young Professional Certificate of Achievement for MD MOBIN">
+            </div>
+            <div class="tag-row"><span>TCS iON</span><span>Career Edge</span></div>
+            <h3>TCS iON Career Edge - Young Professional</h3>
+            <p>Completed the Young Professional course from 23 May to 30 June 2026. Topics included communication, presentation, resume writing, interview skills, business etiquette, accounting fundamentals, IT skills, and an overview of artificial intelligence. Certificate ID: 272697-32319220-1016.</p>
+            <div class="project-actions">
+              <a href="certificates/tcs-career-edge-young-professional.jpg" target="_blank" rel="noreferrer">View Certificate &nearr;</a>
+              <a href="certificates/tcs-certificate.pdf" download>Download PDF &darr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card">
+            <div class="project-visual certificate-preview">
+              <img src="certificates/apana-time-data-science-internship.png" alt="Data Science Internship completion certificate from Apana Time Tech Solutions">
+            </div>
+            <div class="tag-row"><span>Internship</span><span>Data Science</span></div>
+            <h3>Data Science Internship</h3>
+            <p>Completed an internship with Apana Time Tech Solutions from 10 January to 10 July 2026. The completion certificate is dated 12 July 2026.</p>
+            <div class="project-actions">
+              <a href="certificates/apana-time-data-science-internship.png" target="_blank" rel="noreferrer">View Certificate &nearr;</a>
+              <a href="certificates/apana-time-data-science-internship.png" download>Download Image &darr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card">
+            <div class="project-visual certificate-preview">
+              <img src="certificates/excel-beginners-to-advanced.png" alt="Microsoft Excel Beginners to Advance course certificate from Skill Course">
+            </div>
+            <div class="tag-row"><span>Microsoft Excel</span><span>Skill Course</span></div>
+            <h3>Microsoft Excel: Beginners to Advance</h3>
+            <p>Completed the Excel course from Skill Course on 14 September 2026. Certificate ID: SC-KJBH38KQJZ.</p>
+            <div class="project-actions">
+              <a href="certificates/excel-beginners-to-advanced.png" target="_blank" rel="noreferrer">View Certificate &nearr;</a>
+              <a href="certificates/excel-beginners-to-advanced.png" download>Download Image &darr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card">
+            <div class="project-visual certificate-preview">
+              <img src="certificates/power-bi-30-day-micro-course.png" alt="30 Days Power BI Micro Course certificate from SkillCourse">
+            </div>
+            <div class="tag-row"><span>Power BI</span><span>SkillCourse</span></div>
+            <h3>30 Days Power BI Micro Course</h3>
+            <p>Completed the Power BI micro course from SkillCourse on 11 September 2026. Certificate ID: SC-NO8R6DAQJ5.</p>
+            <div class="project-actions">
+              <a href="certificates/power-bi-30-day-micro-course.png" target="_blank" rel="noreferrer">View Certificate &nearr;</a>
+              <a href="certificates/power-bi-30-day-micro-course.png" download>Download Image &darr;</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card">
+            <div class="project-visual certificate-preview">
+              <img src="certificates/python-30-day-micro-course.png" alt="30 Days Python Micro Course certificate from SkillCourse">
+            </div>
+            <div class="tag-row"><span>Python</span><span>SkillCourse</span></div>
+            <h3>30 Days Python Micro Course</h3>
+            <p>Completed the Python micro course from SkillCourse on 25 November 2026. Certificate ID: SC-XB9CCVDHXK.</p>
+            <div class="project-actions">
+              <a href="certificates/python-30-day-micro-course.png" target="_blank" rel="noreferrer">View Certificate &nearr;</a>
+              <a href="certificates/python-30-day-micro-course.png" download>Download Image &darr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
       <section id="experience" class="stats-cta glass-card">
-        <div class="stats-grid">
+        <div id="achievementGrid" class="stats-grid">
           <div class="stat">
             <span class="stat-icon code">&lt;/&gt;</span>
             <strong>20+</strong>
@@ -278,11 +353,11 @@
       <section id="contact" class="contact-section glass-card">
         <div>
           <h2>Contact MD MOBIN</h2>
-          <p>Ready to build a web app, dashboard or data project? Send a message and let's start.</p>
+          <p><span id="contactMessage">Ready to build a web app, dashboard or data project? Send a message and let's start.</span></p>
         </div>
         <div class="contact-links">
-          <a href="tel:+917903906481">Call: 7903906481</a>
-          <a href="mailto:mdmobin7903@gmail.com">Email: mdmobin7903@gmail.com</a>
+          <a id="contactPhone" href="tel:+917903906481">Call: 7903906481</a>
+          <a id="contactEmail" href="mailto:mdmobin7903@gmail.com">Email: mdmobin7903@gmail.com</a>
         </div>
       </section>
     </main>
@@ -292,7 +367,7 @@
         <span class="brand-mark">M</span>
         <div>
           <strong>MD MOBIN</strong>
-          <small>Web Developer &amp; Data Analyst</small>
+          <small data-portfolio="role">Web Developer &amp; Data Analyst</small>
           <p>Building digital products and data solutions that create impact.</p>
         </div>
       </div>
@@ -303,6 +378,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
         <a href="#experience">Experience</a>
         <a href="#blog">Blog</a>
         <a href="#contact">Contact</a>
@@ -323,6 +399,7 @@
     </footer>
   </div>
 
+  <script src="portfolio-content.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

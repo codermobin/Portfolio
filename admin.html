@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src https://api.github.com; base-uri 'none'; object-src 'none'">
+  <title>Portfolio Admin | MD MOBIN</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="admin-header">
+      <div>
+        <p class="eyebrow">MD MOBIN · PORTFOLIO</p>
+        <h1>Content Admin</h1>
+        <p>Manage your profile, resume, projects, and certificates. Changes publish to GitHub when you choose Publish.</p>
+      </div>
+      <a class="button button-secondary" href="index.html">View portfolio</a>
+    </header>
+
+    <section class="panel connect-panel" id="connectPanel">
+      <div>
+        <h2>Connect to GitHub</h2>
+        <p id="repoLabel">Repository: codermobin/Portfolio · main</p>
+        <p class="muted">Use a fine-grained token for this repository with Contents: Read and write. The token stays in this tab's memory and clears when you sign out or reload.</p>
+        <a href="https://github.com/settings/personal-access-tokens/new?name=Portfolio%20Admin&amp;description=Portfolio%20content%20editor&amp;target_name=codermobin&amp;expires_in=90&amp;contents=write" target="_blank" rel="noreferrer">Create a fine-grained token</a>
+      </div>
+      <form id="connectForm" class="connect-form">
+        <label for="githubToken">Fine-grained token</label>
+        <input id="githubToken" name="githubToken" type="password" autocomplete="off" spellcheck="false" required>
+        <button class="button button-primary" type="submit">Connect</button>
+      </form>
+      <p id="connectionStatus" class="status" role="status"></p>
+    </section>
+
+    <div id="adminWorkspace" hidden>
+      <section class="publish-bar panel">
+        <div>
+          <strong id="connectedRepository">Connected</strong>
+          <p id="pendingSummary" class="muted">No unpublished changes.</p>
+        </div>
+        <div class="toolbar-actions">
+          <button id="publishButton" class="button button-primary" type="button">Publish to GitHub</button>
+          <button id="logoutButton" class="button button-secondary" type="button">Sign out</button>
+        </div>
+      </section>
+      <p id="publishStatus" class="status" role="status"></p>
+
+      <section class="panel">
+        <h2>Profile and contact</h2>
+        <form id="profileForm" class="form-grid">
+          <label>Professional title<input id="profileRole" required></label>
+          <label>Email<input id="profileEmail" type="email" required></label>
+          <label>Phone<input id="profilePhone" type="tel"></label>
+          <label>GitHub profile URL<input id="profileGithub" type="url"></label>
+          <label>LinkedIn URL<input id="profileLinkedin" type="url"></label>
+          <label>X profile URL<input id="profileX" type="url"></label>
+          <label class="full-width">Hero introduction<textarea id="profileHero" rows="3"></textarea></label>
+          <label class="full-width">About text<textarea id="profileAbout" rows="3"></textarea></label>
+          <label>About tagline<input id="profileTagline"></label>
+          <label>Contact section text<input id="profileContact"></label>
+          <label class="full-width">Skills, separated by commas<textarea id="profileSkills" rows="2"></textarea></label>
+          <label class="full-width">Achievement rows (one per line: value | label | icon)<textarea id="profileAchievements" rows="4"></textarea></label>
+          <div class="form-actions full-width"><button class="button button-secondary" type="submit">Save profile changes</button></div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="section-title"><div><h2>Resume</h2><p id="resumeCurrent" class="muted"></p></div></div>
+        <div class="inline-form">
+          <label class="file-field">Upload replacement PDF<input id="resumeFile" type="file" accept="application/pdf,.pdf"></label>
+          <button id="removeResume" class="button button-danger" type="button">Remove resume</button>
+        </div>
+        <p class="help-text">The new file is staged locally until you publish. Publishing replaces the current resume file on the branch.</p>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <div><h2>Projects</h2><p class="muted">Edit existing cards, add new work, or attach a project image or downloadable file.</p></div>
+          <button id="newProject" class="button button-secondary" type="button">Add project</button>
+        </div>
+        <div id="projectList" class="managed-list"></div>
+        <form id="projectForm" class="edit-form" hidden>
+          <h3 id="projectFormTitle">New project</h3>
+          <input id="projectId" type="hidden">
+          <div class="form-grid">
+            <label>Project title<input id="projectTitle" required></label>
+            <label>Technologies, separated by commas<input id="projectTech"></label>
+            <label class="full-width">Description<textarea id="projectDescription" rows="3" required></textarea></label>
+            <label>Preview style<select id="projectVisual"><option value="dashboard">Dashboard</option><option value="career">Career app</option><option value="clusters">Data visualization</option></select></label>
+            <label>Demo URL<input id="projectDemo" type="url"></label>
+            <label>GitHub URL<input id="projectRepo" type="url"></label>
+            <label>Cover image<input id="projectImage" type="file" accept="image/png,image/jpeg,image/webp"></label>
+            <label>Project file<input id="projectFile" type="file"></label>
+            <div class="form-actions full-width">
+              <button class="button button-primary" type="submit">Save project</button>
+              <button id="cancelProject" class="button button-secondary" type="button">Cancel</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <div><h2>Certificates and achievements</h2><p class="muted">Certificate files are added to the repository with the content update.</p></div>
+          <button id="newCertificate" class="button button-secondary" type="button">Add certificate</button>
+        </div>
+        <div id="certificateList" class="managed-list"></div>
+        <form id="certificateForm" class="edit-form" hidden>
+          <h3 id="certificateFormTitle">New certificate</h3>
+          <input id="certificateId" type="hidden">
+          <div class="form-grid">
+            <label>Certificate title<input id="certificateTitle" required></label>
+            <label>Issuer<input id="certificateIssuer"></label>
+            <label>Date or period<input id="certificateDate"></label>
+            <label>Certificate ID<input id="certificateNumber"></label>
+            <label class="full-width">Achievement description<textarea id="certificateDescription" rows="3" required></textarea></label>
+            <label>Certificate file<input id="certificateFile" type="file" accept="application/pdf,image/png,image/jpeg,image/webp,.pdf"></label>
+            <div class="form-actions full-width">
+              <button class="button button-primary" type="submit">Save certificate</button>
+              <button id="cancelCertificate" class="button button-secondary" type="button">Cancel</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel notice-panel">
+        <h2>How publishing works</h2>
+        <p>Publish creates one commit on the configured branch. Removing a certificate, project attachment, or resume deletes that file from the current branch in the same commit. GitHub keeps earlier commits in its history.</p>
+      </section>
+    </div>
+  </main>
+  <script src="admin-config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
