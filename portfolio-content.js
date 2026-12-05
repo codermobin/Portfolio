@@ -63,14 +63,23 @@
     });
   }
 
+  function attachPreview(visual, source, alt, loadingMessage) {
+    const img = make("img");
+    img.alt = alt;
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.fetchPriority = "low";
+    const hint = make("span", "preview-hint", loadingMessage);
+    img.addEventListener("load", () => hint.remove(), { once: true });
+    img.addEventListener("error", () => { img.remove(); hint.textContent = "Preview unavailable"; }, { once: true });
+    visual.append(hint, img);
+    img.src = source;
+  }
   function projectVisual(project) {
     const image = assetUrl(project.imagePath);
     if (image) {
       const visual = make("div", "project-visual certificate-preview");
-      const img = make("img");
-      img.src = image;
-      img.alt = project.title + " project preview";
-      visual.append(img);
+      attachPreview(visual, image, project.title + " project preview", "Loading project preview…");
       return visual;
     }
     if (project.visual === "career") {
@@ -118,9 +127,9 @@
       const demo = webUrl(project.demoUrl);
       const repo = webUrl(project.repoUrl);
       const file = assetUrl(project.filePath);
-      if (demo) action(actions, "Live Demo &nearr;", demo, { external: /^https?:/i.test(demo) });
-      if (file) action(actions, "Project File &darr;", file, { download: true });
-      if (repo) action(actions, "GitHub GH &nearr;", repo, { external: true });
+      if (demo) action(actions, "Live Demo ↗", demo, { external: /^https?:/i.test(demo) });
+      if (file) action(actions, "Project File ↓", file, { download: true });
+      if (repo) action(actions, "GitHub GH ↗", repo, { external: true });
       if (actions.childElementCount) card.append(actions);
       return card;
     });
@@ -137,12 +146,9 @@
       if (preview && /\.pdf$/i.test(preview)) {
         visual.classList.add("pdf-preview");
         visual.setAttribute("aria-hidden", "true");
-        visual.append(make("i", "fa-solid fa-file-pdf"), make("span", "", "Certificate PDF"));
+        visual.append(make("span", "pdf-file-icon", "PDF"), make("span", "", "Certificate PDF"));
       } else if (preview) {
-        const img = make("img");
-        img.src = preview;
-        img.alt = certificate.title + " certificate";
-        visual.append(img);
+        attachPreview(visual, preview, certificate.title + " certificate", "Loading certificate…");
       } else {
         visual.classList.add("pdf-preview");
         visual.append(make("span", "", "Certificate file"));
@@ -154,9 +160,10 @@
       card.append(tags, make("h3", "", certificate.title || "Certificate"), make("p", "", certificate.description || ""));
       if (certificate.certificateId) card.append(make("p", "", "Certificate ID: " + certificate.certificateId));
       const actions = make("div", "project-actions");
-      if (preview) action(actions, "View Certificate &nearr;", preview, { external: true });
+      const viewFile = assetUrl(certificate.filePath) || preview;
+      if (viewFile) action(actions, "View Certificate ↗", viewFile, { external: true });
       const file = assetUrl(certificate.filePath);
-      if (file) action(actions, "Download File &darr;", file, { download: true });
+      if (file) action(actions, "Download File ↓", file, { download: true });
       if (actions.childElementCount) card.append(actions);
       return card;
     });
@@ -193,7 +200,7 @@
 
   async function loadPortfolioData() {
     try {
-      const response = await fetch("portfolio-data.json", { cache: "no-store" });
+      const response = await fetch("portfolio-data.json");
       if (!response.ok) return;
       const data = await response.json();
       renderProfile(data);

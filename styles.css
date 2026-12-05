@@ -300,6 +300,13 @@ a {
   line-height: 1.75;
 }
 
+.action-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -763,10 +770,29 @@ a {
   line-height: 1.7;
 }
 
-.certificate-preview {
+.certificate-grid .project-visual.certificate-preview {
   display: grid;
   place-items: center;
   background: #f7f7f7;
+}
+
+.preview-hint {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  color: var(--muted);
+  background: rgba(7, 17, 33, 0.92);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.certificate-grid .preview-hint {
+  color: #53627a;
+  background: rgba(247, 247, 247, 0.92);
 }
 
 .certificate-preview img {
@@ -776,6 +802,10 @@ a {
   object-fit: contain;
 }
 
+.certificate-grid .project-visual.pdf-preview {
+  background: linear-gradient(145deg, rgba(20, 31, 66, 0.96), rgba(48, 28, 92, 0.92));
+}
+
 .pdf-preview {
   align-content: center;
   gap: 12px;
@@ -783,9 +813,16 @@ a {
   background: linear-gradient(145deg, rgba(20, 31, 66, 0.96), rgba(48, 28, 92, 0.92));
 }
 
-.pdf-preview i {
+.pdf-file-icon {
+  display: grid;
+  width: 58px;
+  height: 64px;
+  place-items: center;
+  border: 2px solid #ff7188;
+  border-radius: 7px;
   color: #ff7188;
-  font-size: 42px;
+  font-size: 14px;
+  font-weight: 800;
 }
 
 .pdf-preview span {
@@ -1410,7 +1447,14 @@ a {
     font-size: 16px;
   }
 
-  .hero-actions {
+  .action-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.hero-actions {
     display: grid;
   }
 

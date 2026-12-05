@@ -3,6 +3,44 @@ const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 const scene = document.querySelector("#scene");
 
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const mobileFrameDelay = window.matchMedia("(max-width: 760px)").matches ? 1000 / 30 : 1000 / 45;
+
+function animateCanvasWhenVisible(canvas, render) {
+  if (!canvas) return;
+  let isVisible = !("IntersectionObserver" in window);
+  let animationFrame = 0;
+  let lastFrameAt = 0;
+  let hasDrawn = false;
+  const drawFrame = (time) => {
+    animationFrame = 0;
+    if (!isVisible || document.hidden) return;
+    if (!hasDrawn || time - lastFrameAt >= mobileFrameDelay) {
+      render();
+      hasDrawn = true;
+      lastFrameAt = time;
+    }
+    if (!prefersReducedMotion) animationFrame = requestAnimationFrame(drawFrame);
+  };
+  const syncAnimation = () => {
+    const shouldDraw = isVisible && !document.hidden && (!prefersReducedMotion || !hasDrawn);
+    if (shouldDraw && !animationFrame) animationFrame = requestAnimationFrame(drawFrame);
+    else if (!shouldDraw && animationFrame) {
+      cancelAnimationFrame(animationFrame);
+      animationFrame = 0;
+    }
+  };
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries) => {
+      isVisible = entries.some((entry) => entry.target === canvas && entry.isIntersecting);
+      syncAnimation();
+    }, { rootMargin: "140px" });
+    observer.observe(canvas);
+  }
+  document.addEventListener("visibilitychange", syncAnimation);
+  syncAnimation();
+}
+
 menuToggle?.addEventListener("click", () => {
   const isOpen = body.classList.toggle("menu-open");
   menuToggle.setAttribute("aria-expanded", String(isOpen));
@@ -114,12 +152,14 @@ const drawConstellation = () => {
     }
   });
 
-  requestAnimationFrame(drawConstellation);
 };
 
 resizeConstellation();
-drawConstellation();
-window.addEventListener("resize", resizeConstellation);
+animateCanvasWhenVisible(constellationCanvas, drawConstellation);
+window.addEventListener("resize", () => {
+  resizeConstellation();
+  if (prefersReducedMotion) drawConstellation();
+});
 
 const chartCanvas = document.querySelector("#dataChart");
 const chartCtx = chartCanvas?.getContext("2d");
@@ -190,10 +230,9 @@ const drawDataChart = () => {
     chartCtx.fill();
   });
 
-  requestAnimationFrame(drawDataChart);
 };
 
-drawDataChart();
+animateCanvasWhenVisible(chartCanvas, drawDataChart);
 
 const clusterCanvas = document.querySelector("#clusterCanvas");
 const clusterCtx = clusterCanvas?.getContext("2d");
@@ -245,7 +284,6 @@ const drawCluster = () => {
     clusterCtx.shadowBlur = 0;
   });
 
-  requestAnimationFrame(drawCluster);
 };
 
-drawCluster();
+animateCanvasWhenVisible(clusterCanvas, drawCluster);
