@@ -125,6 +125,21 @@
       "repoUrl": "https://github.com/codermobin/healthcare-analytics-disease-prediction",
       "imagePath": "portfolio-assets/gemini-generated-image-74ylqi74ylqi74yl-1-f85199cf.png",
       "filePath": ""
+    },
+    {
+      "id": "project-1796561051190",
+      "title": "Student Performance & Placement Analysis",
+      "description": "Analyzed student performance and placement data using Excel, SQL, and Power BI. Created interactive dashboards to identify performance trends and placement insights.",
+      "technologies": [
+        "Excel",
+        "SQL",
+        "Power BI"
+      ],
+      "visual": "dashboard",
+      "demoUrl": "",
+      "repoUrl": "https://github.com/codermobin/student-performance-placement-prediction",
+      "imagePath": "portfolio-assets/gemini-generated-image-74ylqi74ylqi74yl-d57cb395.png",
+      "filePath": ""
     }
   ],
   "certificates": [
