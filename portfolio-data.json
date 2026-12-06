@@ -111,6 +111,20 @@
       "repoUrl": "https://github.com/codermobin/employee-management-system-sql",
       "imagePath": "portfolio-assets/gemini-generated-image-s8ni8os8ni8os8ni-51f6e251.png",
       "filePath": ""
+    },
+    {
+      "id": "project-1796560925430",
+      "title": "Healthcare & Disease Prediction",
+      "description": "Built a machine learning model using Python to predict diseases based on patient data. Performed data preprocessing, visualization, model training, and evaluation.",
+      "technologies": [
+        "Python",
+        "Machine Learning"
+      ],
+      "visual": "dashboard",
+      "demoUrl": "",
+      "repoUrl": "https://github.com/codermobin/healthcare-analytics-disease-prediction",
+      "imagePath": "portfolio-assets/gemini-generated-image-74ylqi74ylqi74yl-1-f85199cf.png",
+      "filePath": ""
     }
   ],
   "certificates": [
