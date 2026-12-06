@@ -192,6 +192,16 @@
       "description": "Completed the Python micro course from SkillCourse.",
       "assetPath": "portfolio-assets/python-certificate-preview.jpg",
       "filePath": "certificates/python-30-day-micro-course.png"
+    },
+    {
+      "id": "certificate-1796564260111",
+      "title": "Mastering Data Structures & Algorithms using C and C++",
+      "issuer": "Udemy — Abdul Bari",
+      "date": "March 21, 2023 (58.5 total hours)",
+      "certificateId": "UC-250badef-254a-4b9f-a8cc-fd406238527b",
+      "description": "Completed a 58.5-hour course covering core data structures, recursion, sorting, trees, graphs, and algorithm analysis using C and C++.",
+      "assetPath": "certificates/c-and-c-certificate-58e91f0a.jpg",
+      "filePath": "certificates/c-and-c-certificate-58e91f0a.jpg"
     }
   ]
 }
