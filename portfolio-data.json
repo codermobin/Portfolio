@@ -140,6 +140,21 @@
       "repoUrl": "https://github.com/codermobin/student-performance-placement-prediction",
       "imagePath": "portfolio-assets/gemini-generated-image-74ylqi74ylqi74yl-d57cb395.png",
       "filePath": ""
+    },
+    {
+      "id": "project-1796795922135",
+      "title": "Sales Performance Dashboard (2025)",
+      "description": "Built an end-to-end Sales Performance Dashboard analyzing 5,000 sales transactions across 4 regions, 3 product categories, and 10 products. Cleaned data and engineered time-intelligence features in Python (Pandas), structured relational tables and executed GROUP BY KPI aggregations in MySQL, and designed an interactive Power BI report using custom DAX measures. Uncovered 830.64M in total sales, 157.15M in total profit (18.92% margin), West as the top-performing region (216.66M), Table as the #1 revenue product (88.92M), and August as the peak sales month (77.42M).",
+      "technologies": [
+        "Python",
+        "MySQL",
+        "Power BI"
+      ],
+      "visual": "dashboard",
+      "demoUrl": "",
+      "repoUrl": "https://github.com/codermobin/Sales_Performance_Dashboard_-2025-",
+      "imagePath": "",
+      "filePath": ""
     }
   ],
   "certificates": [
