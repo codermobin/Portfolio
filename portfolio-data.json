@@ -227,6 +227,16 @@
       "description": "Completed a 62-hour full-stack web development training covering modern front-end and back-end web application development.",
       "assetPath": "certificates/certificate-of-completion-for-the-complete-full--827a5acc.jpg",
       "filePath": "certificates/certificate-of-completion-for-the-complete-full--827a5acc.jpg"
+    },
+    {
+      "id": "certificate-1796798300320",
+      "title": "hello",
+      "issuer": "15/55/20",
+      "date": "15545",
+      "certificateId": "5522666",
+      "description": "5548555",
+      "assetPath": "certificates/mysql-dcl-security-cheat-sheet-42f39e07.png",
+      "filePath": "certificates/mysql-dcl-security-cheat-sheet-42f39e07.png"
     }
   ]
 }
