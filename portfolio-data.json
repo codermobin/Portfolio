@@ -237,6 +237,16 @@
       "description": "Completed the Data Science for Beginners course offered by Board Infinity, covering foundational data science concepts and workflows. Certificate No.: CERT-20261223-9610880. Issued: 23 Dec 2026.",
       "assetPath": "certificates/data-science-for-beginners-115kb-7f0a64cb.jpg",
       "filePath": "certificates/data-science-for-beginners-115kb-7f0a64cb.jpg"
+    },
+    {
+      "id": "certificate-1798095438444",
+      "title": "AI Foundations",
+      "issuer": "AI Foundations",
+      "date": "23-12-2026",
+      "certificateId": "Digital Badge",
+      "description": "Earned the AI Foundations digital badge from OpenAI Academy, demonstrating foundational knowledge of artificial intelligence concepts and practical AI applications.",
+      "assetPath": "certificates/bee9cfcd-f361-474e-88cc-fa75e7ab2dec-0d6692c2.png",
+      "filePath": "certificates/bee9cfcd-f361-474e-88cc-fa75e7ab2dec-0d6692c2.png"
     }
   ]
 }
